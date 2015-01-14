@@ -1,13 +1,14 @@
 
-API Mínima: 
-API 10 (Android 2.3.3 Gingerbread)
+. API Mínima: 
 
-Permisos:
+     - API 10 (Android 2.3.3 Gingerbread)
 
-Internet
+. Permisos:
 
-READ_PHONE_STATE
+     - Internet
 
-WAKE_LOCK
+     - READ_PHONE_STATE
 
-VIBRATE
+     - WAKE_LOCK
+
+     - VIBRATE
