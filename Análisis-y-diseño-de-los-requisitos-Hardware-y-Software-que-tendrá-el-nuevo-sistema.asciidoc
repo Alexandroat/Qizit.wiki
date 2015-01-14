@@ -2,8 +2,7 @@
 . API Mínima: 
 
      - API 10 (Android 2.3.3 Gingerbread)
-
-https://docs.google.com/drawings/d/1Tsgo47-xQOKnTyETrwMjNo4Gfb2nWZfaMbnGBMHa9cE/pub?w=663&h=478
+       https://docs.google.com/drawings/d/1Tsgo47-xQOKnTyETrwMjNo4Gfb2nWZfaMbnGBMHa9cE/pub?w=663&h=478
 . Permisos:
 
      - Internet
