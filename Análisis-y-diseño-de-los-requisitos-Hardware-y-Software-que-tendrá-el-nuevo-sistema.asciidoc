@@ -13,3 +13,6 @@
      - WAKE_LOCK => Impedir que el teléfono entre en modo de suspensión
 
      - VIBRATE
+
+
+![](https://docs.google.com/drawings/d/1Tsgo47-xQOKnTyETrwMjNo4Gfb2nWZfaMbnGBMHa9cE/pub?w=663&h=478)
