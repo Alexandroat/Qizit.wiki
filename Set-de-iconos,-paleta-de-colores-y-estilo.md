@@ -8,4 +8,4 @@
 
 3. Icono de la aplicación:
 
-![](https://docs.google.com/drawings/d/1wuqqapiZNMZfOrvcLO7-D5ZempoVVhNZoe2HG8r6Kr0/pub?w=443&h=473)
+![](https://docs.google.com/drawings/d/1wuqqapiZNMZfOrvcLO7-D5ZempoVVhNZoe2HG8r6Kr0/pub?w=25&h=25)
