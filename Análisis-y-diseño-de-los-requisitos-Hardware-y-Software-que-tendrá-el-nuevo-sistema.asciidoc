@@ -7,8 +7,8 @@
 
      - Internet
 
-     - READ_PHONE_STATE
+     - READ_PHONE_STATE =>Llamadas de telefono – leer ID y estado del teléfono
 
-     - WAKE_LOCK
+     - WAKE_LOCK => Impedir que el teléfono entre en modo de suspensión
 
      - VIBRATE
