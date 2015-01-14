@@ -7,7 +7,7 @@
 
      - Internet
 
-     - READ_PHONE_STATE =>Llamadas de telefono – leer ID y estado del teléfono
+     - READ_PHONE_STATE =>Llamadas de teléfono – leer ID y estado del teléfono
 
      - WAKE_LOCK => Impedir que el teléfono entre en modo de suspensión
 
