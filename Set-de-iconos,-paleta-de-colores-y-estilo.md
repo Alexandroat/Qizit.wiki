@@ -1,6 +1,6 @@
 1. Tipografía
 
-   -Roboto 
+   - Roboto 
 
 2. Set de iconos
 
