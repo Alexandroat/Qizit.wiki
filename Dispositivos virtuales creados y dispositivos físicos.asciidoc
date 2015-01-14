@@ -1,4 +1,3 @@
-Dispositivos virtuales creados y dispositivos físicos 
 
 Virtual Devices que vamos a usar:
      Nexus 10 (5.0 Lollipop)
