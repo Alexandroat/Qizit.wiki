@@ -1,0 +1,12 @@
+Dispositivos virtuales creados y dispositivos físicos 
+
+Virtual Devices que vamos a usar:
+     Nexus 10 (5.0 Lollipop)
+     Nexus 5 (5.0.0 Lollipop)
+     Samsung Galaxy Note 3 (4.4.4)
+     Sony Xperia Z (4.3)
+Dispositivos físicos:
+    Hisense U688(4.3)
+    Samsung Galaxy S4 (4.4.2)
+    Samsung Note 3 (4.4.2)
+    Samsung galaxy mini (2.3.?)
