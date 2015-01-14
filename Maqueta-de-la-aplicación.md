@@ -1,1 +1,1 @@
-https://drive.google.com/open?id=0B5BdZpphPP4_S0dGRzB2REJMUzA&authuser=0
+![](https://docs.google.com/drawings/d/1Og4yb8-3wEMFQ8GTQ4IcCBr2957FLXwXKYpcAJI_9yw/pub?w=405&h=593)
