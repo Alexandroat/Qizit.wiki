@@ -10,6 +10,8 @@ Creación de las ventanas registro y logueo.
 
 Definición de Intents para pasar datos entre Activities.
 
+Externalización de Strings.
+
 Contenido más atractivo con diferentes imágenes en los iconos.
 
 Funcionalidad en el ActionBar con despliegue de menú (Progresos, cómo jugar, sobre nosotros, logOut y Ajustes).
