@@ -12,7 +12,7 @@ Definición de Intents para pasar datos entre Activities.
 
 Contenido más atractivo con diferentes imágenes en los iconos.
 
-Funcionalidad en el ActionBar con despliegue de menú (Progresos, cómo jugar, sobre nosotros, logOut y Ajustes.
+Funcionalidad en el ActionBar con despliegue de menú (Progresos, cómo jugar, sobre nosotros, logOut y Ajustes).
 
 Implementación del diseño atendiendo a la funcionalidad y usabilidad para favorecer la experiencia de usuario.
 
