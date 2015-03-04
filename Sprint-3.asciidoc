@@ -19,6 +19,8 @@ Se ha modificado la ventana de login y de inicio de sesión, incluido su color.
 
 image::https://docs.google.com/drawings/d/1E1yY6hS-mbxmFC0JwxXoELmcWi6s17jDBRS1JAjjhno/pub?w=652&h=723[dddd]
 
+image::https://docs.google.com/drawings/d/1YAwbXfAZpE5EzNfNgjEG-jaijh0EfMmlTcttWmesm7s/pub?w=960&h=720[ddd9]
+
 El logo de la aplicación ha cambiado.
 
 image::https://docs.google.com/drawings/d/1iRFGFV-bUQbifH7eRtmG9iu-we-qDc6f9WdOPwBzCyI/pub?w=960&h=720[ddd6]
