@@ -7,7 +7,7 @@ Se ha modificado el ActionBar, añadiendo el icono y la funcionalidad de compart
 Se han modificado los layouts de la ventana principal y de las categorías.
 
 Se ha cambiado la imagen del Splash Screen.
-
+image::https://docs.google.com/drawings/d/1zNP51hU0GjrVqT9bdVMkM0KNR3RMiJlDHmjeouwKFGA/pub?w=734&h=720[ddd2]
 Se ha modificado la ventana de login y de inicio de sesión, incluido su color.
 
 image::https://docs.google.com/drawings/d/1E1yY6hS-mbxmFC0JwxXoELmcWi6s17jDBRS1JAjjhno/pub?w=652&h=723[dddd]
