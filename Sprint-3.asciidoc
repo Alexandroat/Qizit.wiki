@@ -10,6 +10,7 @@ Se ha cambiado la imagen del Splash Screen.
 
 Se ha modificado la ventana de login y de inicio de sesión, incluido su color.
 
+
 El logo de la aplicación ha cambiado.
 
 La aplicación puede crear notificaciones.
