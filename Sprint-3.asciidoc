@@ -10,6 +10,7 @@ image::https://docs.google.com/drawings/d/1Mn5dLlPcvfUJ1llUqxqwzOyKaDk4NL3QDbsrM
 
 Se han modificado los layouts de la ventana principal y de las categorías.
 
+image::https://docs.google.com/drawings/d/1M7C5Jh9e-3JArmTtpCUy1K88rBO65pY3ZAmYvTEWycE/pub?w=960&h=720[ddd8]
 Se ha cambiado la imagen del Splash Screen.
 
 image::https://docs.google.com/drawings/d/1zNP51hU0GjrVqT9bdVMkM0KNR3RMiJlDHmjeouwKFGA/pub?w=734&h=720[ddd2]
