@@ -4,6 +4,8 @@ En el primer inicio de la aplicación no solo crea las tablas, sino que también
 
 Se ha modificado el ActionBar, añadiendo el icono y la funcionalidad de compartir. También se han añadido imágenes a los distintos ajustes del menú del ActionBar.
 
+image::https://docs.google.com/drawings/d/1OTK6DzqRyPqdMkWVSaNm-t5B-32YFrg4BQM4Ep1QASs/pub?w=960&h=720[ddd5]
+
 image::https://docs.google.com/drawings/d/1Mn5dLlPcvfUJ1llUqxqwzOyKaDk4NL3QDbsrM77EhK8/pub?w=960&h=720[ddd4]
 
 Se han modificado los layouts de la ventana principal y de las categorías.
