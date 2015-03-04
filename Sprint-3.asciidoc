@@ -9,7 +9,7 @@ Se han modificado los layouts de la ventana principal y de las categorías.
 Se ha cambiado la imagen del Splash Screen.
 
 Se ha modificado la ventana de login y de inicio de sesión, incluido su color.
-
+![](https://docs.google.com/drawings/d/1E1yY6hS-mbxmFC0JwxXoELmcWi6s17jDBRS1JAjjhno/pub?w=652&h=723)
 El logo de la aplicación ha cambiado.
 
 La aplicación puede crear notificaciones.
