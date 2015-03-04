@@ -24,4 +24,6 @@ image::https://docs.google.com/drawings/d/1iRFGFV-bUQbifH7eRtmG9iu-we-qDc6f9WdOP
 
 La aplicación puede crear notificaciones.
 
+image::https://docs.google.com/drawings/d/1WEeeZKYvNcdspr3kOeo7rjVbY2ycaaQbP7LsjXSPlFg/pub?w=960&h=720[ddd7]
+
 La rama del proyecto que se está utilizando es: https://github.com/Alexandroat/Qizit/tree/actionBarYbbdd
