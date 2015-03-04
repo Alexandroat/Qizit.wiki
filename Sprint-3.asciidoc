@@ -20,6 +20,8 @@ image::https://docs.google.com/drawings/d/1E1yY6hS-mbxmFC0JwxXoELmcWi6s17jDBRS1J
 
 El logo de la aplicación ha cambiado.
 
+image::https://docs.google.com/drawings/d/1iRFGFV-bUQbifH7eRtmG9iu-we-qDc6f9WdOPwBzCyI/pub?w=960&h=720[ddd6]
+
 La aplicación puede crear notificaciones.
 
 La rama del proyecto que se está utilizando es: https://github.com/Alexandroat/Qizit/tree/actionBarYbbdd
