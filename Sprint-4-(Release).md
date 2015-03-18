@@ -1,7 +1,6 @@
 - Nuevos cambios en la estética de la interfaz (siguiendo el modelo de las actividades ya implementadas de logeo y registro).
 
-![splash](https://docs.google.com/drawings/d/1jaZ241f9z7SqHeQh_wCmgWRsQa8ROW_vmsTUufHeT9s/pub?w=143&h=261)
-
+![1](https://docs.google.com/drawings/d/19TWBsq0vv3B91FXJhK9cu6S2GknFM5bJPE6lw6hm5jA/pub?w=464&h=728)
 
 
 
